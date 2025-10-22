@@ -2,6 +2,9 @@
 
 Веб-страница с подробной информацией о городе Хьюстон, штат Техас, США.
 
+<img width="1402" height="649" alt="image" src="https://github.com/user-attachments/assets/8cf81fa9-6bf4-4564-8d87-0e186800832b" />
+
+
 ---
 
 ## Описание проекта
